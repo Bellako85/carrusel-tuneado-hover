@@ -1,0 +1,44 @@
+<style>
+.carru-tuneado-hover {
+  display: flex;
+  width: 600px;
+  height: 430px;
+}
+
+.carru-tuneado-hover img {
+  width: 0px;
+  flex-grow: 1;
+  object-fit: cover;
+  opacity: .8;
+  transition: .5s ease;
+}
+
+.carru-tuneado-hover img:hover {
+  flex: 5;
+  cursor: crosshair;
+  opacity: 1;
+  filter: contrast(120%);
+  
+}
+
+.carru-tuneado-hover:hover img{
+  opacity: .4;
+  filter: brightness(50%);
+}
+
+.carru-tuneado-hover img:hover{
+  flex: 5;
+  opacity: 1;
+  opacity: 1;
+  filter: brightness(100%) contrast(120%);
+  cursor: crosshair;
+}
+
+</style>
+
+<section class="carru-tuneado-hover">
+ <img src="">
+ <img src="">
+ <img src="">
+ <img src="">
+</section>
